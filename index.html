@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circlemakers Staging Services</title>
+  <style>
+    :root {
+      --bg: #f6f1ea;
+      --card: #fffdf9;
+      --text: #24364f;
+      --muted: #5f6f82;
+      --gold: #c5a15a;
+      --line: #e8dccb;
+      --navy: #0f3154;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #f7f2ea 0%, #efe4d7 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+    .container {
+      width: min(1100px, 100%);
+      margin: 0 auto;
+      padding: 18px;
+    }
+
+    .card {
+      background: rgba(255,255,255,.92);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: 0 18px 50px rgba(62, 41, 18, .12);
+      overflow: hidden;
+    }
+
+    header {
+      padding: 32px 20px 18px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .22em;
+      color: var(--gold);
+      font-size: .78rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 6vw, 4.2rem);
+      line-height: 1.05;
+      color: var(--navy);
+    }
+
+    .subtitle {
+      max-width: 760px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr .9fr;
+      gap: 0;
+    }
+
+    .panel {
+      padding: 24px 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .panel:not(:last-child) {
+      border-right: 1px solid var(--line);
+    }
+
+    .label {
+      font-size: .78rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .value {
+      font-size: 1.05rem;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .section {
+      padding: 24px 20px 8px;
+      border-top: 1px solid var(--line);
+    }
+
+    .section h2 {
+      margin: 0 0 12px;
+      color: var(--navy);
+      font-size: 1.4rem;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding-bottom: 22px;
+    }
+
+    .service {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      color: var(--text);
+    }
+
+    .service strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 0 20px 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid var(--navy);
+      background: var(--navy);
+      color: #fff;
+      min-width: 160px;
+      text-align: center;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: var(--navy);
+    }
+
+    footer {
+      padding: 18px 20px 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: .95rem;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 800px) {
+      .hero-grid,
+      .services {
+        grid-template-columns: 1fr;
+      }
+      .panel:not(:last-child) {
+        border-right: none;
+      }
+      .cta-row {
+        flex-direction: column;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header>
+        <div class="eyebrow">Home Staging & Design</div>
+        <h1>Circlemakers Staging Services</h1>
+        <p class="subtitle">
+          Home staging and design for realtors and homeowners. We create polished, welcoming spaces that help properties stand out.
+        </p>
+      </header>
+
+      <div class="hero-grid">
+        <div class="panel">
+          <div class="label">Lead Stager</div>
+          <div class="value">Lauri Garretson</div>
+        </div>
+        <div class="panel">
+          <div class="label">Business Address</div>
+          <div class="value">1001 Sweetwater Road, Greensboro, GA 30642</div>
+        </div>
+        <div class="panel">
+          <div class="label">Phone</div>
+          <div class="value">
+            <a href="tel:16027179494">602-717-9494</a>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="label">Email</div>
+          <div class="value">
+            <a href="mailto:lauri.garretson@gmail.com">lauri.garretson@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <h2>What We Do</h2>
+        <div class="services">
+          <div class="service">
+            <strong>Home Staging</strong>
+            Occupied and vacant staging to help homes show their best.
+          </div>
+          <div class="service">
+            <strong>Design Support</strong>
+            Styling and design help for homeowners and realtors.
+          </div>
+          <div class="service">
+            <strong>Listing Prep</strong>
+            Visual updates that improve listing photos and showings.
+          </div>
+          <div class="service">
+            <strong>Property Presentation</strong>
+            Clean, inviting spaces that connect with buyers quickly.
+          </div>
+        </div>
+      </section>
+
+      <div class="cta-row">
+        <a class="btn" href="tel:16027179494">Call Now</a>
+        <a class="btn secondary" href="mailto:lauri.garretson@gmail.com">Email Us</a>
+        <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=1001+Sweetwater+Road+Greensboro+GA+30642" target="_blank" rel="noopener">Open Address</a>
+      </div>
+
+      <footer>
+        Circlemakers Staging Services • Greensboro, GA
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
